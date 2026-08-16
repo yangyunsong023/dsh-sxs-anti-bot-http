@@ -1,0 +1,4 @@
+# dsh-sxs-anti-bot-http bundle — 挂载插件
+- insert:
+    - id: dsh-sxs-anti-bot-http
+      name: 'dsh-sxs-anti-bot-http'
